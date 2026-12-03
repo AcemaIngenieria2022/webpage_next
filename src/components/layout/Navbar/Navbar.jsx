@@ -12,8 +12,8 @@ const SERVICES_LINKS = [
 const CHANNEL_LINKS = [
   { href: '/pqrs', label: 'PQRS' },
   { href: '/linea-etica', label: 'Línea Ética' },
-  { href: '/acoso-laboral', label: 'Acoso laboral y discriminación' },
-  { href: '/acoso-sexual', label: 'Acoso sexual' },
+  { href: '/acoso-laboral', label: 'Acoso laboral' },
+  { href: '/acoso-sexual', label: 'Acoso sexual y discriminación' },
   { href: '/requerimiento-legal', label: 'Requerimientos legales' },
   { href: '/atencion-comunidad', label: 'Atención a la comunidad' },
 ];

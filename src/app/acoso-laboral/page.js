@@ -2,15 +2,15 @@ import ChannelReportForm from '@/components/shared/ChannelReportForm/ChannelRepo
 import styles from '@/components/shared/PqrForm/PqrForm.module.css';
 
 export const metadata = {
-  title: 'Acoso laboral y discriminación - ACEMA Ingeniería',
-  description: 'Canal para reportar situaciones de acoso laboral y discriminación.',
+  title: 'Acoso laboral - ACEMA Ingeniería',
+  description: 'Canal para reportar situaciones de acoso laboral.',
 };
 
 export default function AcosoLaboralPage() {
   return (
     <main style={{ minHeight: '100vh', background: '#f1f1f1' }}>
       <ChannelReportForm
-        title="Acoso laboral y discriminación"
+        title="Acoso laboral"
         channel="Acoso laboral"
         intro={
           <p className={styles.channelIntroCentered}>

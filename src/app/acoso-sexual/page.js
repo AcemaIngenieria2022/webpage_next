@@ -1,15 +1,15 @@
 import ChannelReportForm from '@/components/shared/ChannelReportForm/ChannelReportForm';
 
 export const metadata = {
-  title: 'Acoso sexual - ACEMA Ingeniería',
-  description: 'Canal para reportar situaciones de acoso sexual en el lugar de trabajo.',
+  title: 'Acoso sexual y discriminación - ACEMA Ingeniería',
+  description: 'Canal para reportar situaciones de acoso sexual y discriminación en el lugar de trabajo.',
 };
 
 export default function AcosoSexualPage() {
   return (
     <main style={{ minHeight: '100vh', background: '#f1f1f1' }}>
       <ChannelReportForm
-        title="Acoso sexual"
+        title="Acoso sexual y discriminación"
         channel="Acoso sexual"
         intro={
           <>
